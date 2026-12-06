@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isoqjon — Mening Oilam va Guruhim</title>
+    <!-- CSS faylini ulash -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== NAVBAR (Yuqori menyu) ==================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo / Ism -->
+            <a href="#" class="logo">Isoqjon</a>
+            
+            <!-- Navigatsiya havolalari -->
+            <ul class="nav-links">
+                <li><a href="#family">Mening Oilam</a></li>
+                <li><a href="#group">Mening Guruhim</a></li>
+                <li><a href="#moments">Mening qiziqishim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO BO'LIMI (Bosh sahifa) ==================== -->
+    <header class="hero">
+        <div class="container">
+            <!-- Profil rasmi -->
+            <img src="mimi.jpg" alt="Isoqjon" class="profile-img">
+            
+            <h1>Isoqjon Portfoliosi</h1>
+            <p class="subtitle">Mening ismim Isoqjon yoshim 11da Itga 3 oydan beri kelaman</p>
+            
+            <!-- Asosiy tugmalar -->
+            <div class="hero-buttons">
+                <a href="#family" class="btn primary">Mening Oilam</a>
+                <a href="#group" class="btn secondary">Mening Guruhim</a>
+
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================== OILAM BO'LIMI ==================== -->
+        <section id="family" class="section">
+            <h2>Mening Oilam</h2>
+            <p class="section-desc">Hayotimdagi eng aziz va mehribon insonlarim</p>
+            
+            <div class="grid">
+                <!-- Dadam kartasi -->
+                <div class="card" onclick="openModal('DADAM.jpg', 'Dadam — Oilamiz ustuni')">
+                    <img src="DADAM.jpg" alt="Dadam">
+                    <div class="card-info">
+                        <h3>Dadam</h3>
+                        <p>Oilamiz ustuni</p>
+                    </div>
+                </div>
+
+                <!-- Oyim kartasi -->
+                <div class="card" onclick="openModal('OYIM.jpg', 'Oyim — Mehribonim')">
+                    <img src="OYIM.jpg" alt="Oyim">
+                    <div class="card-info">
+                        <h3>Oyim</h3>
+                        <p>Mehribonim</p>
+                    </div>
+                </div>
+
+                <!-- O'zimning kartam -->
+                <div class="card" onclick="openModal('mimi.jpg', 'Isoqjon')">
+                    <img src="mimi.jpg" alt="">
+                    <div class="card-info">
+                        <h3>men</h3>
+                        <p>Mehrbon Aka</p>
+                    </div>
+                </div>
+
+                <!-- Ukam 1 -->
+                <div class="card" onclick="openModal('Ukam1.jpg', 'Ukam — Esdalik surat')">
+                    <img src="Ukam1.jpg" alt="Ukam 1">
+                    <div class="card-info">
+                        <h3>Ukam</h3>
+                        <p>Eng  yaxshi yordamchim</p>
+                    </div>
+                </div>
+
+                <!-- Ukam 2 -->
+                <div class="card" onclick="openModal('Ukam2.jpg', 'Ukam — Qiziqarli lahza')">
+                    <img src="Ukam2.jpg" alt="Ukam 2">winget install Schniz.fnm
+    
+                    
+                    <div class="card-info">
+                        <h3>Ukam</h3>
+                        <p>Oilamiz yoqim toyi</p>
+                    </div>
+                </div>
+
+                <!-- Ukam 3 -->
+                <div class="card" onclick="openModal('Ukam3.jpg', 'Ukam — Yana bir xotira')">
+                    <img src="Ukam3.jpg" alt="Ukam 3">
+                    <div class="card-info">
+                        <h3>Ukam</h3>
+                        <p>Topolon chimiz</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== GURUH BO'LIMI ==================== -->
+        <section id="group" class="section">
+            <h2>Mening Guruhim</h2>
+            <p class="section-desc">Birga o'qiydigan va har doim qo'llab-quvvatlaydigan guruhdoshlarim</p>
+            
+            <div class="grid">
+                <!-- Islombek -->
+                <div class="card" onclick="openModal('b.jpg', 'Islombek — Guruhdoshim')">
+                    <img src="b.jpg" alt="Islombek">
+                    <div class="card-info">
+                        <h3>Islombek</h3>
+                        <p>Guruh a'zosi</p>
+                    </div>  
+                </div>
+
+                <!-- Javohir -->
+                <div class="card" onclick="openModal('jovoxir.jpg', 'Javohir — Guruhdoshim')">
+                    <img src="jovoxir.jpg" alt="Javohir">
+                    <div class="card-info">
+                        <h3>Javohir</h3>
+                        <p>Guruh a'zosi</p>
+                    </div>
+                </div>
+                 <div class="card" onclick="openModal('Habbibullohh.jpg', 'Habbibullohh — Guruhdoshim')">
+                    <img src="Habbibullohh.jpg" alt="Habbibuloh">
+                    <div class="card-info">
+                        <h3>Habbibuloh</h3>
+                        <p>Guruh a'zosi</p>
+                    </div>
+                </div>
+
+                <!-- Sardor -->
+                <div class="card" onclick="openModal('sardor.jpg', 'Sardor — Guruhdoshim')">
+                    <img src="sardor.jpg" alt="Sardor">
+                    <div class="card-info">
+                        <h3>Sardor</h3>
+                        <p>Guruh a'zosi</p>
+                    </div>
+                </div>
+
+                <!-- Shoh -->
+                <div class="card" onclick="openModal('shoh.jpg', 'Shoh — Guruhdoshim')">
+                    <img src="shoh.jpg" alt="Shoh">
+                    <div class="card-info">
+                        <h3>Shoh</h3>
+                        <p>Guruh a'zosi</p>
+                    </div>
+                </div>
+
+                <!-- Abdulloh -->
+                <div class="card" onclick="openModal('a.jpg', 'Abdulloh — Guruhdoshim')">
+                    <img src="a.jpg" alt="Abdulloh">
+                    <div class="card-info">
+                        <h3>Abdulloh</h3>
+                        <p>Guruh a'zosi</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== QIZIQISHLAR / XOTIRALAR BO'LIMI ==================== -->
+        <section id="moments" class="section">
+            <h2>Mening qiziqishim</h2>
+            
+            <div class="grid">
+                <!-- Lahza 1 -->
+                <div class="card" onclick="openModal('1.jpg', 'Esdalik lahza 1')">
+                    <img src="1.jpg" alt="Rasm A">
+                    <div class="card-info"><h3>Lahza 1</h3></div>
+                </div>
+
+                <!-- Lahza 2 -->
+                <div class="card" onclick="openModal('2.jpg', 'Esdalik lahza 2')">
+                    <img src="2.jpg" alt="Rasm B">
+                    <div class="card-info"><h3>Lahza 2</h3></div>
+                </div>
+
+                <!-- Maxsus xotira -->
+                <div class="card" onclick="openModal('3.jpg', 'Maxsus xotira')">
+                    <img src="3.jpg" alt="Maxsus rasm">
+                    <div class="card-info"><h3>Maxsus xotira</h3></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== FOOTER (Pastki qism) ==================== -->
+    <footer>
+        <div class="container">
+            <p class="copyright">2026 Isoqjon — Mening Oilam va Mening Guruhim  Portfoliosi.</p>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL (Rasmni kattalashtirish oynasi) ==================== -->
+    <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close">×</span> <!-- Yopish tugmasi -->
+        <img class="modal-content" id="modalImg">
+        <div id="caption"></div> <!-- Rasm ostidagi matn -->
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Rasmni modalda ochish funksiyasi
+        function openModal(src, text) {
+            document.getElementById('imageModal').style.display = "flex";
+            document.getElementById('modalImg').src = src;
+            document.getElementById('caption').innerText = text;
+        }
+
+        // Modalni yopish funksiyasi
+        function closeModal() {
+            document.getElementById('imageModal').style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
